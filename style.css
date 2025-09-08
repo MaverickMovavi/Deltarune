@@ -1,0 +1,38 @@
+body {
+    background-color: rgb(77, 126, 233);
+}
+h1 {
+    text-align: center;
+    font-size: 100px;
+    color: white;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+img {
+    width: 100%;
+}
+.first {
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.second {
+    font-size: 25px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.third {
+    font-size: 26px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+h2 {
+    font-size: 30px
+}
+textarea {
+    width: 500px;
+}
+.kris {
+    width: 250px
+}
+.fifth {
+    font-size: 30px;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
